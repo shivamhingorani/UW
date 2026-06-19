@@ -1,0 +1,6 @@
+[submodule "Courses"]
+	path = Courses
+	url = git@github.com:shivamhingorani/UW-Courses.git
+[submodule "Extracurriculars"]
+	path = Extracurriculars
+	url = git@github.com:shivamhingorani/UW-Extracurriculars.git
